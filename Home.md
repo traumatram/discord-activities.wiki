@@ -1,4 +1,5 @@
 Welcome to the discord-activities wiki!
+
 If you want to host it yourself, you can download it, unzip or:
 
 go into your terminal/cmd prompt and type this
